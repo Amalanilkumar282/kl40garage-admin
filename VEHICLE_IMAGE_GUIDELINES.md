@@ -3,6 +3,7 @@
 ## 📸 Image Requirements
 
 ### Minimum Requirements
+
 - **Minimum Images**: 3 images per vehicle (enforced by system)
 - **Recommended**: 4 images per vehicle
 - **Maximum**: 15 images per vehicle
@@ -10,6 +11,7 @@
 ### Why 3-4 Images?
 
 Having multiple quality images of each vehicle is essential for:
+
 1. **Customer Confidence**: Multiple angles build trust and reduce surprises
 2. **Better Conversions**: Vehicles with 3+ images get 60% more inquiries
 3. **Professional Presentation**: Shows attention to detail
@@ -21,6 +23,7 @@ Having multiple quality images of each vehicle is essential for:
 ## 🎯 Required Image Angles
 
 ### 1. Front View (Primary/Featured) ⭐
+
 - **Purpose**: Main showcase image, used in listings
 - **What to show**: Full front of vehicle showing grille, headlights, bumper
 - **Tips**:
@@ -29,6 +32,7 @@ Having multiple quality images of each vehicle is essential for:
   - Clean, professional look
 
 ### 2. Side View (Profile)
+
 - **Purpose**: Shows vehicle proportions and design
 - **What to show**: Complete side profile from door to door
 - **Tips**:
@@ -37,6 +41,7 @@ Having multiple quality images of each vehicle is essential for:
   - Captures the vehicle's lines
 
 ### 3. Interior View
+
 - **Purpose**: Highlights comfort and features
 - **What to show**: Dashboard, steering wheel, seats, center console
 - **Tips**:
@@ -45,6 +50,7 @@ Having multiple quality images of each vehicle is essential for:
   - Good lighting is crucial
 
 ### 4. Rear View (Recommended)
+
 - **Purpose**: Complete the 360° view
 - **What to show**: Rear bumper, taillights, trunk/boot
 - **Tips**:
@@ -59,6 +65,7 @@ Having multiple quality images of each vehicle is essential for:
 Enhance your listing with these additional shots:
 
 ### Exterior Details
+
 - ✅ **Engine Bay**: Open hood, clean engine
 - ✅ **Wheels/Alloys**: Closeup of rims and tires
 - ✅ **Door Details**: Door handles, side mirrors
@@ -66,6 +73,7 @@ Enhance your listing with these additional shots:
 - ✅ **Special Features**: Spoilers, body kits, etc.
 
 ### Interior Details
+
 - ✅ **Driver's Seat**: From driver's perspective
 - ✅ **Rear Seats**: Back seat comfort and space
 - ✅ **Boot/Trunk**: Cargo space capacity
@@ -74,6 +82,7 @@ Enhance your listing with these additional shots:
 - ✅ **Odometer Reading**: Current mileage proof
 
 ### Documentation
+
 - ✅ **Service History**: Documents (optional)
 - ✅ **Inspection Report**: If available
 - ✅ **Original Documents**: Registration, warranty
@@ -83,26 +92,31 @@ Enhance your listing with these additional shots:
 ## 📐 Technical Specifications
 
 ### Image Quality
-| Specification | Requirement | Why |
-|--------------|-------------|-----|
-| **Format** | JPG, PNG, WebP | Universal compatibility |
-| **Resolution** | Minimum 1920x1080 (Full HD) | Sharp on all devices |
-| **Aspect Ratio** | 16:9 or 4:3 | Consistent display |
-| **File Size** | 500KB - 2MB per image | Fast loading, good quality |
-| **Color Space** | sRGB | Consistent colors |
+
+| Specification    | Requirement                 | Why                        |
+| ---------------- | --------------------------- | -------------------------- |
+| **Format**       | JPG, PNG, WebP              | Universal compatibility    |
+| **Resolution**   | Minimum 1920x1080 (Full HD) | Sharp on all devices       |
+| **Aspect Ratio** | 16:9 or 4:3                 | Consistent display         |
+| **File Size**    | 500KB - 2MB per image       | Fast loading, good quality |
+| **Color Space**  | sRGB                        | Consistent colors          |
 
 ### Photography Tips
-1. **Lighting**: 
+
+1. **Lighting**:
+
    - Natural daylight (golden hour is best)
    - Avoid harsh shadows
    - Overcast days work great
 
 2. **Background**:
+
    - Clean, uncluttered
    - Neutral colors
    - No distracting elements
 
 3. **Camera Settings**:
+
    - Use landscape mode
    - Keep camera level
    - Focus on the vehicle
@@ -144,6 +158,7 @@ https://example.com/bmw-rear.jpg
 ## 🚫 Common Mistakes to Avoid
 
 ### ❌ DON'T:
+
 - Use blurry or low-resolution images
 - Upload images with people in them
 - Use images with watermarks (unless yours)
@@ -153,6 +168,7 @@ https://example.com/bmw-rear.jpg
 - Include personal information (phone numbers, addresses)
 
 ### ✅ DO:
+
 - Clean the vehicle thoroughly before photography
 - Use consistent lighting across all images
 - Show the actual condition (don't hide defects)
@@ -180,17 +196,20 @@ If using a smartphone:
 ## 🖼️ Example Image Sets
 
 ### Budget Vehicle (3 images minimum):
+
 1. Front view
 2. Interior view
 3. Side view
 
 ### Standard Listing (4 images):
+
 1. Front 3/4 view
 2. Side profile
 3. Interior dashboard
 4. Rear 3/4 view
 
 ### Premium Listing (7-10 images):
+
 1. Front 3/4 view
 2. Side profile
 3. Rear 3/4 view
@@ -203,7 +222,9 @@ If using a smartphone:
 10. Special features
 
 ### Luxury Vehicle (10-15 images):
+
 All of the above PLUS:
+
 - Entertainment system
 - Sunroof
 - Multiple interior angles
@@ -216,6 +237,7 @@ All of the above PLUS:
 ## 🔗 Image Hosting Options
 
 ### Recommended Services:
+
 1. **Cloudinary** - Free tier, good CDN
 2. **ImgBB** - Free image hosting
 3. **AWS S3** - Professional, scalable
@@ -223,6 +245,7 @@ All of the above PLUS:
 5. **Google Drive** (Public links)
 
 ### How to Upload:
+
 1. Upload images to hosting service
 2. Get public URL for each image
 3. Copy URLs (comma-separated)
@@ -251,12 +274,14 @@ Before adding a vehicle, ensure:
 ## 📊 Impact of Quality Images
 
 ### Statistics:
+
 - Vehicles with **3+ images** get **60% more views**
 - Vehicles with **4+ images** get **85% more inquiries**
 - High-quality images increase **sale probability by 40%**
 - Proper interior shots reduce **questions by 50%**
 
 ### Return on Investment:
+
 - **15 minutes** of professional photography
 - Results in **faster sales** and **better prices**
 - Reduces **buyer hesitation** and **inspection time**
@@ -266,6 +291,7 @@ Before adding a vehicle, ensure:
 ## 🎓 Professional Photography Services
 
 Consider hiring a professional for:
+
 - Luxury vehicles ($50,000+)
 - Special edition vehicles
 - Classic/vintage cars
@@ -279,6 +305,7 @@ Consider hiring a professional for:
 ## 📞 Need Help?
 
 If you have questions about:
+
 - Image requirements
 - Photography tips
 - Image hosting
