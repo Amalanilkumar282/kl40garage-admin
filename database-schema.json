@@ -1,0 +1,469 @@
+{
+  "database": "kl40garage_admin",
+  "description": "Database schema for KL40 Garage - Malik Cars Admin Panel",
+  "version": "1.0.0",
+  "collections": {
+    "vehicles": {
+      "description": "Stores all premium pre-owned vehicle information",
+      "fields": {
+        "_id": {
+          "type": "ObjectId",
+          "description": "Unique identifier for the vehicle",
+          "required": true,
+          "auto_generated": true
+        },
+        "title": {
+          "type": "String",
+          "description": "Vehicle title/name (e.g., '2020 BMW 5 Series')",
+          "required": true,
+          "max_length": 200
+        },
+        "slug": {
+          "type": "String",
+          "description": "URL-friendly version of title for routing",
+          "required": true,
+          "unique": true,
+          "index": true
+        },
+        "brand": {
+          "type": "String",
+          "description": "Vehicle manufacturer brand",
+          "required": true,
+          "examples": ["BMW", "Mercedes-Benz", "Audi", "Porsche", "Lexus"]
+        },
+        "model": {
+          "type": "String",
+          "description": "Vehicle model name",
+          "required": true
+        },
+        "year": {
+          "type": "Number",
+          "description": "Manufacturing year",
+          "required": true,
+          "min": 1990,
+          "max": 2025
+        },
+        "price": {
+          "type": "Number",
+          "description": "Vehicle price in your local currency",
+          "required": true,
+          "min": 0
+        },
+        "originalPrice": {
+          "type": "Number",
+          "description": "Original price before discount (optional)",
+          "required": false
+        },
+        "mileage": {
+          "type": "Number",
+          "description": "Vehicle mileage in kilometers",
+          "required": true,
+          "min": 0
+        },
+        "condition": {
+          "type": "String",
+          "description": "Vehicle condition status",
+          "required": true,
+          "enum": ["Excellent", "Very Good", "Good", "Fair"],
+          "default": "Good"
+        },
+        "fuelType": {
+          "type": "String",
+          "description": "Type of fuel the vehicle uses",
+          "required": true,
+          "enum": ["Petrol", "Diesel", "Electric", "Hybrid", "CNG", "LPG"]
+        },
+        "transmission": {
+          "type": "String",
+          "description": "Transmission type",
+          "required": true,
+          "enum": ["Automatic", "Manual", "Semi-Automatic", "CVT"]
+        },
+        "engineCapacity": {
+          "type": "String",
+          "description": "Engine capacity (e.g., '2.0L', '3.5L')",
+          "required": true
+        },
+        "color": {
+          "type": "String",
+          "description": "Exterior color of the vehicle",
+          "required": true
+        },
+        "interiorColor": {
+          "type": "String",
+          "description": "Interior color/material",
+          "required": false
+        },
+        "bodyType": {
+          "type": "String",
+          "description": "Vehicle body type",
+          "required": true,
+          "enum": ["Sedan", "SUV", "Coupe", "Hatchback", "Convertible", "Wagon", "Van", "Truck"]
+        },
+        "seatingCapacity": {
+          "type": "Number",
+          "description": "Number of seats",
+          "required": true,
+          "min": 2,
+          "max": 15
+        },
+        "doors": {
+          "type": "Number",
+          "description": "Number of doors",
+          "required": true,
+          "enum": [2, 3, 4, 5]
+        },
+        "ownershipHistory": {
+          "type": "Number",
+          "description": "Number of previous owners",
+          "required": true,
+          "min": 0
+        },
+        "registrationNumber": {
+          "type": "String",
+          "description": "Vehicle registration/plate number",
+          "required": false
+        },
+        "vinNumber": {
+          "type": "String",
+          "description": "Vehicle Identification Number (VIN)",
+          "required": false
+        },
+        "description": {
+          "type": "String",
+          "description": "Detailed description of the vehicle",
+          "required": true,
+          "max_length": 2000
+        },
+        "features": {
+          "type": "Array of Strings",
+          "description": "List of vehicle features and amenities",
+          "required": true,
+          "examples": [
+            "Leather Seats",
+            "Sunroof",
+            "Navigation System",
+            "Parking Sensors",
+            "Backup Camera",
+            "Cruise Control",
+            "Bluetooth",
+            "Alloy Wheels",
+            "Climate Control",
+            "Power Windows"
+          ]
+        },
+        "images": {
+          "type": "Array of Objects",
+          "description": "Vehicle images with metadata - minimum 3 images required for clear display on main website",
+          "required": true,
+          "min_items": 3,
+          "max_items": 15,
+          "structure": {
+            "url": {
+              "type": "String",
+              "description": "Image URL or path"
+            },
+            "alt": {
+              "type": "String",
+              "description": "Alt text for accessibility"
+            },
+            "isPrimary": {
+              "type": "Boolean",
+              "description": "Whether this is the main display image"
+            },
+            "order": {
+              "type": "Number",
+              "description": "Display order"
+            }
+          }
+        },
+        "status": {
+          "type": "String",
+          "description": "Current status of the vehicle listing",
+          "required": true,
+          "enum": ["available", "sold", "reserved", "under_inspection"],
+          "default": "available",
+          "index": true
+        },
+        "isFeatured": {
+          "type": "Boolean",
+          "description": "Whether to feature this vehicle on homepage",
+          "required": true,
+          "default": false,
+          "index": true
+        },
+        "location": {
+          "type": "String",
+          "description": "Vehicle location/showroom",
+          "required": false
+        },
+        "warrantyAvailable": {
+          "type": "Boolean",
+          "description": "Whether warranty is available",
+          "required": true,
+          "default": false
+        },
+        "warrantyDetails": {
+          "type": "String",
+          "description": "Warranty information",
+          "required": false
+        },
+        "serviceHistory": {
+          "type": "Boolean",
+          "description": "Whether full service history is available",
+          "required": true,
+          "default": false
+        },
+        "accidentHistory": {
+          "type": "Boolean",
+          "description": "Whether vehicle has accident history",
+          "required": true,
+          "default": false
+        },
+        "inspectionReport": {
+          "type": "String",
+          "description": "URL to inspection report document",
+          "required": false
+        },
+        "videoUrl": {
+          "type": "String",
+          "description": "YouTube or video URL showcasing the vehicle",
+          "required": false
+        },
+        "views": {
+          "type": "Number",
+          "description": "Number of times vehicle page was viewed",
+          "required": true,
+          "default": 0
+        },
+        "inquiries": {
+          "type": "Number",
+          "description": "Number of inquiries received",
+          "required": true,
+          "default": 0
+        },
+        "createdAt": {
+          "type": "Date",
+          "description": "Record creation timestamp",
+          "required": true,
+          "auto_generated": true
+        },
+        "updatedAt": {
+          "type": "Date",
+          "description": "Last update timestamp",
+          "required": true,
+          "auto_generated": true
+        },
+        "createdBy": {
+          "type": "ObjectId",
+          "description": "Reference to admin user who created the listing",
+          "ref": "admins",
+          "required": true
+        },
+        "updatedBy": {
+          "type": "ObjectId",
+          "description": "Reference to admin user who last updated",
+          "ref": "admins",
+          "required": false
+        }
+      },
+      "indexes": [
+        { "field": "slug", "unique": true },
+        { "field": "status" },
+        { "field": "isFeatured" },
+        { "field": "brand" },
+        { "field": "year" },
+        { "field": "createdAt", "order": "desc" }
+      ]
+    },
+    "admins": {
+      "description": "Admin users who can manage the system",
+      "fields": {
+        "_id": {
+          "type": "ObjectId",
+          "description": "Unique identifier",
+          "required": true,
+          "auto_generated": true
+        },
+        "name": {
+          "type": "String",
+          "description": "Admin full name",
+          "required": true
+        },
+        "email": {
+          "type": "String",
+          "description": "Admin email (login credential)",
+          "required": true,
+          "unique": true,
+          "index": true
+        },
+        "password": {
+          "type": "String",
+          "description": "Hashed password (bcrypt)",
+          "required": true
+        },
+        "role": {
+          "type": "String",
+          "description": "Admin role/permission level",
+          "required": true,
+          "enum": ["super_admin", "admin", "editor"],
+          "default": "admin"
+        },
+        "isActive": {
+          "type": "Boolean",
+          "description": "Whether admin account is active",
+          "required": true,
+          "default": true
+        },
+        "lastLogin": {
+          "type": "Date",
+          "description": "Last login timestamp",
+          "required": false
+        },
+        "createdAt": {
+          "type": "Date",
+          "description": "Account creation timestamp",
+          "required": true,
+          "auto_generated": true
+        },
+        "updatedAt": {
+          "type": "Date",
+          "description": "Last update timestamp",
+          "required": true,
+          "auto_generated": true
+        }
+      },
+      "indexes": [
+        { "field": "email", "unique": true }
+      ]
+    },
+    "inquiries": {
+      "description": "Customer inquiries about vehicles",
+      "fields": {
+        "_id": {
+          "type": "ObjectId",
+          "required": true,
+          "auto_generated": true
+        },
+        "vehicleId": {
+          "type": "ObjectId",
+          "ref": "vehicles",
+          "required": true,
+          "index": true
+        },
+        "customerName": {
+          "type": "String",
+          "required": true
+        },
+        "customerEmail": {
+          "type": "String",
+          "required": true
+        },
+        "customerPhone": {
+          "type": "String",
+          "required": true
+        },
+        "message": {
+          "type": "String",
+          "required": true
+        },
+        "status": {
+          "type": "String",
+          "enum": ["new", "contacted", "interested", "not_interested", "closed"],
+          "default": "new",
+          "required": true
+        },
+        "notes": {
+          "type": "String",
+          "description": "Admin notes about the inquiry"
+        },
+        "createdAt": {
+          "type": "Date",
+          "required": true,
+          "auto_generated": true
+        },
+        "respondedAt": {
+          "type": "Date"
+        }
+      },
+      "indexes": [
+        { "field": "vehicleId" },
+        { "field": "status" },
+        { "field": "createdAt", "order": "desc" }
+      ]
+    }
+  },
+  "relationships": {
+    "vehicles_to_admins": {
+      "type": "many-to-one",
+      "description": "Each vehicle is created/updated by an admin"
+    },
+    "inquiries_to_vehicles": {
+      "type": "many-to-one",
+      "description": "Each inquiry is about a specific vehicle"
+    }
+  },
+  "implementation_notes": {
+    "image_requirements": {
+      "minimum_images": 3,
+      "recommended_images": 4,
+      "maximum_images": 15,
+      "recommended_angles": [
+        "1. Front view - Shows the vehicle from the front (Primary/Featured image)",
+        "2. Side view - Shows the complete side profile",
+        "3. Interior view - Shows dashboard, seats, and interior features",
+        "4. Rear view - Shows the back of the vehicle"
+      ],
+      "optional_additional_images": [
+        "Engine bay",
+        "Wheels/Alloys closeup",
+        "Additional interior angles",
+        "Boot/Trunk space",
+        "Special features closeup",
+        "Dashboard closeup",
+        "Entertainment system",
+        "Odometer reading"
+      ],
+      "image_guidelines": {
+        "format": "JPG, PNG, or WebP",
+        "resolution": "Minimum 1920x1080 (Full HD)",
+        "aspect_ratio": "16:9 or 4:3",
+        "file_size": "500KB - 2MB per image (optimized)",
+        "lighting": "Good natural or professional lighting",
+        "background": "Clean, uncluttered background"
+      }
+    },
+    "public_website_integration": {
+      "description": "How to use this database in your public website",
+      "steps": [
+        "1. Create API endpoints in your public site to fetch vehicle data",
+        "2. Create a '/malik-cars' or '/premium-vehicles' page",
+        "3. Fetch vehicles where status='available' and optionally isFeatured=true",
+        "4. Create individual vehicle detail pages using the slug field (e.g., /vehicles/[slug])",
+        "5. Display images in a carousel/gallery (minimum 3 images ensures good presentation)",
+        "6. Use images[0] (isPrimary=true) as the thumbnail in listing pages",
+        "7. Show all features as a bulleted list",
+        "8. Add an inquiry form that posts to the inquiries collection",
+        "9. Update views count when a vehicle page is visited",
+        "10. Filter vehicles by brand, year, price range, etc."
+      ],
+      "example_queries": {
+        "get_all_available": "db.vehicles.find({ status: 'available' }).sort({ createdAt: -1 })",
+        "get_featured": "db.vehicles.find({ status: 'available', isFeatured: true }).limit(6)",
+        "get_by_slug": "db.vehicles.findOne({ slug: 'bmw-5-series-2020' })",
+        "search_by_brand": "db.vehicles.find({ brand: 'BMW', status: 'available' })",
+        "price_range": "db.vehicles.find({ price: { $gte: 50000, $lte: 100000 }, status: 'available' })"
+      }
+    },
+    "best_practices": [
+      "Always hash passwords using bcrypt before storing",
+      "Generate slug from title automatically (lowercase, hyphenated)",
+      "Validate image uploads (format, size)",
+      "Use transactions when updating related data",
+      "Implement soft delete instead of hard delete if needed",
+      "Cache frequently accessed data",
+      "Optimize images before uploading",
+      "Add pagination for large result sets"
+    ]
+  }
+}

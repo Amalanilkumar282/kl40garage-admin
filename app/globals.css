@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-black: #000000;
+  --color-yellow: #FFD700;
+  --color-red: #DC2626;
+  --color-orange: #F97316;
+  --color-white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+  color: #FFFFFF;
+  min-height: 100vh;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #FFD700 0%, #F97316 100%);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFD700;
+}
+
+/* Custom Button Styles */
+.btn-primary {
+  @apply bg-gradient-to-r from-primary-yellow to-primary-orange text-black font-semibold py-2 px-6 rounded-lg hover:opacity-90 transition-all duration-200 hover:scale-105;
+}
+
+.btn-secondary {
+  @apply bg-dark-700 text-white font-semibold py-2 px-6 rounded-lg hover:bg-dark-600 transition-all duration-200 border border-dark-600;
+}
+
+.btn-danger {
+  @apply bg-primary-red text-white font-semibold py-2 px-6 rounded-lg hover:bg-red-700 transition-all duration-200;
+}
+
+/* Card Styles */
+.card {
+  @apply bg-dark-800 rounded-xl p-6 shadow-xl border border-dark-700;
+}
+
+.card-hover {
+  @apply card hover:shadow-2xl hover:border-primary-yellow transition-all duration-300 hover:scale-105;
+}
+
+/* Input Styles */
+.input-field {
+  @apply w-full bg-dark-700 border border-dark-600 rounded-lg px-4 py-2 text-white placeholder-gray-400 focus:outline-none focus:border-primary-yellow focus:ring-2 focus:ring-primary-yellow/20 transition-all;
+}
+
+.input-label {
+  @apply block text-sm font-medium text-gray-300 mb-2;
+}
+
+.input-error {
+  @apply text-primary-red text-sm mt-1;
+}
+
+/* Badge Styles */
+.badge {
+  @apply inline-block px-3 py-1 rounded-full text-xs font-semibold;
+}
+
+.badge-success {
+  @apply badge bg-green-500/20 text-green-400 border border-green-500/30;
+}
+
+.badge-warning {
+  @apply badge bg-yellow-500/20 text-yellow-400 border border-yellow-500/30;
+}
+
+.badge-danger {
+  @apply badge bg-red-500/20 text-red-400 border border-red-500/30;
+}
+
+.badge-info {
+  @apply badge bg-blue-500/20 text-blue-400 border border-blue-500/30;
+}
+
+/* Table Styles */
+.table-container {
+  @apply overflow-x-auto rounded-lg border border-dark-700;
+}
+
+.table {
+  @apply w-full text-left;
+}
+
+.table thead {
+  @apply bg-dark-800 border-b border-dark-700;
+}
+
+.table th {
+  @apply px-6 py-4 text-sm font-semibold text-primary-yellow uppercase tracking-wider;
+}
+
+.table td {
+  @apply px-6 py-4 text-sm text-gray-300 border-b border-dark-700;
+}
+
+.table tbody tr {
+  @apply hover:bg-dark-700 transition-colors duration-150;
+}
+
+/* Loading Spinner */
+.spinner {
+  @apply inline-block w-6 h-6 border-4 border-gray-600 border-t-primary-yellow rounded-full animate-spin;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Status Indicators */
+.status-dot {
+  @apply inline-block w-2 h-2 rounded-full mr-2;
+}
+
+.status-available {
+  @apply status-dot bg-green-500;
+}
+
+.status-sold {
+  @apply status-dot bg-red-500;
+}
+
+.status-reserved {
+  @apply status-dot bg-yellow-500;
+}
+
+.status-inspection {
+  @apply status-dot bg-blue-500;
+}
+
+/* Toast Customization */
+.Toastify__toast {
+  background: #1a1a1a !important;
+  color: white !important;
+  border: 1px solid #333333 !important;
+}
+
+.Toastify__toast--success {
+  border-color: #10b981 !important;
+}
+
+.Toastify__toast--error {
+  border-color: #DC2626 !important;
+}
+
+.Toastify__toast--warning {
+  border-color: #FFD700 !important;
+}
+
+.Toastify__progress-bar {
+  background: linear-gradient(135deg, #FFD700 0%, #F97316 100%) !important;
+}
